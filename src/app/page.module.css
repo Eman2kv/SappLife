@@ -1,0 +1,87 @@
+/* Arrière-plan général et container */
+.container {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #e0f7ff, #ffffff);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.title {
+  color: #0070f3;
+  font-size: 2rem;
+}
+
+.search {
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 220px;
+}
+
+/* Main et grille */
+.main {
+  flex: 1;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/* Carte produit */
+.card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  background-color: white;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Image */
+.image {
+  width: 100%;
+  border-radius: 5px;
+}
+
+/* Bouton */
+.button {
+  padding: 8px 16px;
+  background-color: #0070f3;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 10px;
+}
+
+.button:hover {
+  background-color: #005bb5;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 20px;
+  color: #555;
+  font-size: 0.9rem;
+}
